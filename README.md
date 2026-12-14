@@ -26,7 +26,7 @@ This project studies:
 |---|---|
 | `TRMSDN_original/` | Original dataset files and annotations included in the repository. |
 | `e1-v8l.py` | YOLOv8l experiment script. |
-| `e2.py`–`e11.py` | Scripts for additional experimental configurations. |
+| `e2.py`–`e11.py` | Scripts for ablation study. |
 | `e12-v8.py` | Script for the proposed EfficientNet-B2-based model. |
 | `v5.py`, `v5l.py` | Scripts associated with YOLOv5 experiments. |
 | `v6.py`, `v6l.py` | Scripts associated with YOLOv6 experiments. |
